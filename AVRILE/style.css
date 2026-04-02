@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .kanan img {
+    
+}
+
+.navbar .kiri , .kanan {
+    display: flex;
+    align-items: center;
+}
+
+.kiri input{
+    border-radius: 25px;
+    padding: 5px;
+}
+
+.lower a{
+    background-color: black;
+    color: azure;
+    padding: 0 15px;
+    font-size: x-small;
+}
+
+.head{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 45;
+}
